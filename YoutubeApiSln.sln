@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YoutubeApi.Application", "YoutubeApi.Application\YoutubeApi.Application.csproj", "{03C3179F-A536-474B-8125-9D09DCCB1D8F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{E28FF8AC-A558-487B-8A3B-283B34AE5BAC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{288168AE-F6A8-44DB-8A73-CE132AE8437E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{8613B6FA-842C-4064-82DF-E1BAE9154E3E}"
+	ProjectSection(SolutionItems) = preProject
+		Presentation\appsettings.json = Presentation\appsettings.json
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YoutubeApi.Domain", "Core\YoutubeApi.Domain\YoutubeApi.Domain.csproj", "{F2A6F3F4-671F-422B-AEF0-E2303125EF7B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YoutubeApi.Infrastructure", "Infrastructure\YoutubeApi.Infrastructure\YoutubeApi.Infrastructure.csproj", "{2AAF613D-FD17-4924-9064-75E014ADDE61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YoutubeApi.Persistence", "Infrastructure\YoutubeApi.Persistence\YoutubeApi.Persistence.csproj", "{50ABB138-F4B2-4947-846F-EBF97DB53384}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YoutubeApi.Api", "Presentation\YoutubeApi.Api\YoutubeApi.Api.csproj", "{B14B22B4-54B0-4A02-9B74-2B1637CEE1D4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{03C3179F-A536-474B-8125-9D09DCCB1D8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03C3179F-A536-474B-8125-9D09DCCB1D8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03C3179F-A536-474B-8125-9D09DCCB1D8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03C3179F-A536-474B-8125-9D09DCCB1D8F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2A6F3F4-671F-422B-AEF0-E2303125EF7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2A6F3F4-671F-422B-AEF0-E2303125EF7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2A6F3F4-671F-422B-AEF0-E2303125EF7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2A6F3F4-671F-422B-AEF0-E2303125EF7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2AAF613D-FD17-4924-9064-75E014ADDE61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AAF613D-FD17-4924-9064-75E014ADDE61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AAF613D-FD17-4924-9064-75E014ADDE61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AAF613D-FD17-4924-9064-75E014ADDE61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50ABB138-F4B2-4947-846F-EBF97DB53384}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50ABB138-F4B2-4947-846F-EBF97DB53384}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50ABB138-F4B2-4947-846F-EBF97DB53384}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50ABB138-F4B2-4947-846F-EBF97DB53384}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B14B22B4-54B0-4A02-9B74-2B1637CEE1D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B14B22B4-54B0-4A02-9B74-2B1637CEE1D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B14B22B4-54B0-4A02-9B74-2B1637CEE1D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B14B22B4-54B0-4A02-9B74-2B1637CEE1D4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{03C3179F-A536-474B-8125-9D09DCCB1D8F} = {E28FF8AC-A558-487B-8A3B-283B34AE5BAC}
+		{F2A6F3F4-671F-422B-AEF0-E2303125EF7B} = {E28FF8AC-A558-487B-8A3B-283B34AE5BAC}
+		{2AAF613D-FD17-4924-9064-75E014ADDE61} = {288168AE-F6A8-44DB-8A73-CE132AE8437E}
+		{50ABB138-F4B2-4947-846F-EBF97DB53384} = {288168AE-F6A8-44DB-8A73-CE132AE8437E}
+		{B14B22B4-54B0-4A02-9B74-2B1637CEE1D4} = {8613B6FA-842C-4064-82DF-E1BAE9154E3E}
+	EndGlobalSection
+EndGlobal

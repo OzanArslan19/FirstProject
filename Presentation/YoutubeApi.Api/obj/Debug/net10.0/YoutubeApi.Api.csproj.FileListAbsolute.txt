@@ -1,0 +1,14 @@
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/bin/Debug/net10.0/YoutubeApi.Api
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/bin/Debug/net10.0/YoutubeApi.Api.deps.json
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/bin/Debug/net10.0/YoutubeApi.Api.runtimeconfig.json
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/bin/Debug/net10.0/YoutubeApi.Api.dll
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/bin/Debug/net10.0/YoutubeApi.Api.pdb
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/obj/Debug/net10.0/YoutubeApi.Api.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/obj/Debug/net10.0/YoutubeApi.Api.AssemblyInfoInputs.cache
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/obj/Debug/net10.0/YoutubeApi.Api.AssemblyInfo.cs
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/obj/Debug/net10.0/YoutubeApi.Api.csproj.CoreCompileInputs.cache
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/obj/Debug/net10.0/YoutubeApi.Api.dll
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/obj/Debug/net10.0/refint/YoutubeApi.Api.dll
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/obj/Debug/net10.0/YoutubeApi.Api.pdb
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/obj/Debug/net10.0/YoutubeApi.Api.genruntimeconfig.cache
+/Users/ozan/RiderProjects/YoutubeApiSln/Presentation/YoutubeApi.Api/obj/Debug/net10.0/ref/YoutubeApi.Api.dll
